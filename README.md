@@ -32,4 +32,4 @@ L'IP publique de `server_web1` change à chaque redémarrage du lab AWS Academy
 Seule l'IP **privée** de `server_db11` (utilisée dans `DB_HOST`) reste stable après un arrêt/démarrage.
 
 ## Démo vidéo
-<lien de la vidéo ou nom du fichier dans le dépôt>
+https://drive.google.com/file/d/1LaSk6fsbNthOtmL8x_e2udN6Tz-ckkni/view?usp=sharing
